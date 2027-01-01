@@ -1,0 +1,532 @@
+{
+  "site": {
+    "name": "Kajal Designly",
+    "headline": "Design it.\nThen make it move.",
+    "intro": "I’m Kajal, a graphic designer. For four years I’ve made logos, brand identities, posters, social posts and app screens, and then animated them.",
+    "description": "Kajal is a graphic designer who makes logos, posters, social posts, app screens and motion, and teaches it on YouTube.",
+    "statement": "AI can make a first draft. A designer decides what’s good, what to correct, and how to make it feel right.",
+    "about": "For the last four years I’ve worked as a graphic designer. Logos, brand identities, posters, social media creatives: the everyday work that real clients and companies need. I also design websites and app screens in Figma, and animate my designs in After Effects.\n\nDesign is changing fast. AI tools can make a layout, a colour palette and even an app screen in seconds, so a lot of people ask whether we still need designers. My honest answer is yes, but the job is changing.\n\nThat’s what I teach on my channel: graphic design, animation and UI/UX, always with a real project. You get the files I use and the mistakes I made, so you don’t have to make them too.",
+    "photo": {
+      "src": "/media/kajal.webp",
+      "alt": "Kajal at a desk with a microphone and two screens",
+      "ratio": 1.2959
+    },
+    "next": {
+      "title": "Coming next: a crash course in UI/UX and motion with Claude",
+      "text": "Together we design one complete app from scratch: the research, the screens, the animation and the promo video. AI is the assistant. The designer’s eyes are yours."
+    },
+    "contact": {
+      "title": "Tell me what you’re making",
+      "text": "A logo, a poster, a set of posts, an app, or something that should move. Write what it’s for and when you need it."
+    },
+    "email": "",
+    "youtube": "https://www.youtube.com/@kajaldesignly",
+    "instagram": "https://www.instagram.com/kajaldesignly/",
+    "linkedin": "",
+    "behance": ""
+  },
+  "works": [
+    {
+      "id": "burger",
+      "title": "Burger",
+      "kind": "poster",
+      "summary": "A poster that stacks a double cheeseburger right up to its own headline.",
+      "story": "The headline bends over the top of the bun, so the word and the burger read as one shape. Tomato, lettuce and sparks fly out of focus at the edges to push the burger forward.",
+      "tools": [
+        "Photoshop"
+      ],
+      "cover": {
+        "src": "/media/burger.webp",
+        "alt": "Poster with the word Burger curved over a tall double cheeseburger, with tomato and lettuce flying around it",
+        "ratio": 0.8
+      },
+      "pictures": [],
+      "video": "",
+      "onHome": true,
+      "jigsaw": true,
+      "hidden": false
+    },
+    {
+      "id": "netwizard-flow",
+      "title": "One intelligent flow",
+      "kind": "motion",
+      "summary": "A 17-second product film for Netwizard, a network tool by Netmeldr.",
+      "story": "Six steps connect to one brain, and the brain opens into the real dashboard. The film shows what the product does before it shows a single screen.",
+      "tools": [
+        "After Effects"
+      ],
+      "cover": {
+        "src": "/media/netwizard-flow.webp",
+        "alt": "Frame from the film: the Netwizard dashboard under the words Built with Netwizard",
+        "ratio": 1.7778
+      },
+      "pictures": [],
+      "video": "/media/netwizard-flow.mp4",
+      "onHome": true,
+      "jigsaw": false,
+      "hidden": false
+    },
+    {
+      "id": "pasta",
+      "title": "Pasta la vista",
+      "kind": "poster",
+      "summary": "One fork, one tomato and a word big enough to hide behind.",
+      "story": "The fork stands in front of the letters, and the tomato takes the place of the S. You still read pasta without it.",
+      "tools": [
+        "Photoshop"
+      ],
+      "cover": {
+        "src": "/media/pasta.webp",
+        "alt": "Poster with a fork full of pasta in front of the word Pasta, with a tomato on top",
+        "ratio": 0.8
+      },
+      "pictures": [],
+      "video": "",
+      "onHome": true,
+      "jigsaw": true,
+      "hidden": false
+    },
+    {
+      "id": "beyond-vision",
+      "title": "Beyond vision",
+      "kind": "poster",
+      "summary": "Type wrapped around a helmet like a ring.",
+      "story": "The headline runs around the head and passes behind it, so flat letters turn into an object in the room.",
+      "tools": [
+        "Photoshop",
+        "Illustrator"
+      ],
+      "cover": {
+        "src": "/media/beyond-vision.webp",
+        "alt": "Dark red poster of a person in a black helmet, with the words Beyond vision circling their head",
+        "ratio": 1
+      },
+      "pictures": [],
+      "video": "",
+      "onHome": true,
+      "jigsaw": false,
+      "hidden": false
+    },
+    {
+      "id": "tool-sprawl",
+      "title": "The cost of tool sprawl",
+      "kind": "social",
+      "summary": "A nine-slide carousel for Netmeldr about teams with too many tools.",
+      "story": "Every slide makes one point and gives it one picture: an hourglass for lost time, a piggy bank for the hidden cost. Blue carries the facts, and red marks what goes wrong.",
+      "tools": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "cover": {
+        "src": "/media/tool-sprawl-1.webp",
+        "alt": "First slide: MSPs lose up to 40% productivity due to tool sprawl",
+        "ratio": 1
+      },
+      "pictures": [
+        {
+          "src": "/media/tool-sprawl-2.webp",
+          "alt": "The real meaning of tool sprawl",
+          "ratio": 1
+        },
+        {
+          "src": "/media/tool-sprawl-3.webp",
+          "alt": "The 40% productivity loss, as a ring chart",
+          "ratio": 1
+        },
+        {
+          "src": "/media/tool-sprawl-4.webp",
+          "alt": "Where time is actually lost, with an hourglass",
+          "ratio": 1
+        },
+        {
+          "src": "/media/tool-sprawl-5.webp",
+          "alt": "The hidden cost, with a piggy bank",
+          "ratio": 1
+        },
+        {
+          "src": "/media/tool-sprawl-6.webp",
+          "alt": "Why MSPs end up here",
+          "ratio": 1
+        },
+        {
+          "src": "/media/tool-sprawl-7.webp",
+          "alt": "What high-performing MSPs do differently",
+          "ratio": 1
+        },
+        {
+          "src": "/media/tool-sprawl-8.webp",
+          "alt": "The future of MSP operations",
+          "ratio": 1
+        },
+        {
+          "src": "/media/tool-sprawl-9.webp",
+          "alt": "Last slide, with a button that says Let’s talk",
+          "ratio": 1
+        }
+      ],
+      "video": "",
+      "onHome": true,
+      "jigsaw": false,
+      "hidden": false
+    },
+    {
+      "id": "bicycle",
+      "title": "Bicycle",
+      "kind": "poster",
+      "summary": "A still bicycle that looks like it is moving.",
+      "story": "The pixels are pulled sideways along the frame and the wheels, as if the wind caught them. Red, yellow and blue keep the rest calm.",
+      "tools": [
+        "Photoshop"
+      ],
+      "cover": {
+        "src": "/media/bicycle.webp",
+        "alt": "Poster of a red bicycle by the sea with its pixels stretched sideways",
+        "ratio": 0.8
+      },
+      "pictures": [],
+      "video": "",
+      "onHome": true,
+      "jigsaw": true,
+      "hidden": false
+    },
+    {
+      "id": "kajal-designly",
+      "title": "Kajal Designly",
+      "kind": "logo",
+      "summary": "My own logo: a K that is also a jigsaw piece.",
+      "story": "Design is putting pieces together until they fit, so the K has a knob on one side and room for the next piece on the others. I drew it in Illustrator and animated it in After Effects.",
+      "tools": [
+        "Illustrator",
+        "After Effects"
+      ],
+      "cover": {
+        "src": "/media/logo-intro.webp",
+        "alt": "The Kajal Designly logo in white on blue, with the line Design it. Then make it move.",
+        "ratio": 1.7778
+      },
+      "pictures": [],
+      "video": "/media/logo-intro.mp4",
+      "onHome": true,
+      "jigsaw": false,
+      "hidden": false
+    },
+    {
+      "id": "tidepool",
+      "title": "Tidepool",
+      "kind": "poster",
+      "summary": "A cold can, a lot of drops and two limes.",
+      "story": "A photomanipulation of a drink can. The name repeats behind it in outlines, and the green of the can spreads into the whole picture.",
+      "tools": [
+        "Photoshop"
+      ],
+      "cover": {
+        "src": "/media/tidepool.webp",
+        "alt": "Dark green poster of a wet Tidepool drink can with limes and mint",
+        "ratio": 0.8
+      },
+      "pictures": [],
+      "video": "",
+      "onHome": true,
+      "jigsaw": true,
+      "hidden": false
+    },
+    {
+      "id": "netwizard-alerts",
+      "title": "More than just alerts",
+      "kind": "motion",
+      "summary": "A 27-second film for Netwizard that starts with one question: now what?",
+      "story": "An alert comes in. The film then follows it from a signal to a pattern to the cause, in the same order as someone who has to fix it.",
+      "tools": [
+        "After Effects"
+      ],
+      "cover": {
+        "src": "/media/netwizard-alerts.webp",
+        "alt": "Frame from the film with the words More intelligence, that’s Netwizard",
+        "ratio": 1.7778
+      },
+      "pictures": [],
+      "video": "/media/netwizard-alerts.mp4",
+      "onHome": true,
+      "jigsaw": false,
+      "hidden": false
+    },
+    {
+      "id": "confidence",
+      "title": "Move with confidence",
+      "kind": "poster",
+      "summary": "A concept poster for a pair of red and white high-tops.",
+      "story": "Two heavy lines of type, one pair of shoes and a lot of empty space. The small round text turns next to the headline like a stamp.",
+      "tools": [
+        "Photoshop"
+      ],
+      "cover": {
+        "src": "/media/confidence.webp",
+        "alt": "Light grey poster of red and white sneakers with the words Move with confidence",
+        "ratio": 0.8
+      },
+      "pictures": [],
+      "video": "",
+      "onHome": false,
+      "jigsaw": true,
+      "hidden": false
+    },
+    {
+      "id": "uk-universities",
+      "title": "Affordable universities in the UK",
+      "kind": "social",
+      "summary": "A four-slide carousel for MastersBuddy, for students who plan to study abroad.",
+      "story": "Each slide answers the next question a student has: where, which degree, who hires afterwards, and who can help.",
+      "tools": [
+        "Photoshop",
+        "Illustrator"
+      ],
+      "cover": {
+        "src": "/media/uk-universities-1.webp",
+        "alt": "First slide: top 10 most affordable universities in the UK around a crown",
+        "ratio": 1
+      },
+      "pictures": [
+        {
+          "src": "/media/uk-universities-2.webp",
+          "alt": "Top 7 degrees to target in the UK, next to Big Ben",
+          "ratio": 1
+        },
+        {
+          "src": "/media/uk-universities-3.webp",
+          "alt": "Top 7 recruiters for these degrees",
+          "ratio": 1
+        },
+        {
+          "src": "/media/uk-universities-4.webp",
+          "alt": "Last slide: book a free consulting session",
+          "ratio": 1
+        }
+      ],
+      "video": "",
+      "onHome": false,
+      "jigsaw": false,
+      "hidden": false
+    },
+    {
+      "id": "my-first-nutrients",
+      "title": "My First Nutrients",
+      "kind": "logo",
+      "summary": "A logo that puts a leaf on a dumbbell.",
+      "story": "Food and training in one shape. Yellow and green stay readable on light and dark backgrounds.",
+      "tools": [
+        "Illustrator"
+      ],
+      "cover": {
+        "src": "/media/my-first-nutrients.webp",
+        "alt": "Logo of a yellow dumbbell with a green leaf and the words My first nutrients",
+        "ratio": 1.2727
+      },
+      "pictures": [],
+      "video": "",
+      "onHome": false,
+      "jigsaw": false,
+      "hidden": false
+    }
+  ],
+  "videos": [
+    {
+      "id": "PedHNNLIa28",
+      "title": "Negative light effect",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "prF4T-XciEU",
+      "title": "3D inflated text",
+      "app": "Illustrator",
+      "short": true
+    },
+    {
+      "id": "W8pzu7q79-o",
+      "title": "Dreamy haze photo effect",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "m3lfKSfUPJY",
+      "title": "Inflated rainbow",
+      "app": "Illustrator",
+      "short": true
+    },
+    {
+      "id": "tP66zm5ytEA",
+      "title": "Wireframe vase",
+      "app": "Illustrator",
+      "short": true
+    },
+    {
+      "id": "3ByGRXliZPA",
+      "title": "Minimal poster design",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "u8oCH6LB9Ns",
+      "title": "Drink poster design",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "X6fqEOlgBeE",
+      "title": "Comic art effect",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "YgWLyDFnV5s",
+      "title": "Elegant black colour effect",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "-_wq9dUxaN8",
+      "title": "Text inside a shape",
+      "app": "Illustrator",
+      "short": true
+    },
+    {
+      "id": "g5ocr3k2JMM",
+      "title": "Glowing eye effect",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "yvErUo5_YWU",
+      "title": "Motion blur effect",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "ZyVBPI8sUDs",
+      "title": "Butterfly illustration",
+      "app": "Illustrator",
+      "short": true
+    },
+    {
+      "id": "PVkBSNpMueU",
+      "title": "Pop art portrait",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "kCTLqdByRgA",
+      "title": "Glow effect on a flower",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "q52hSgWMKWw",
+      "title": "Text portrait poster",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "-CX8WFOlZlg",
+      "title": "Turn a photo into an oil painting",
+      "app": "Photoshop",
+      "short": true
+    },
+    {
+      "id": "vKo01bjNqgY",
+      "title": "3D chrome text",
+      "app": "Illustrator",
+      "short": true
+    },
+    {
+      "id": "mNnJtvu_zU4",
+      "title": "Dolphin vector illustration",
+      "app": "Illustrator",
+      "short": true
+    },
+    {
+      "id": "XuLaslTvwIA",
+      "title": "3D headphones",
+      "app": "Illustrator",
+      "short": true
+    }
+  ],
+  "notes": [],
+  "products": [
+    {
+      "id": "deco-house",
+      "title": "Deco House",
+      "kind": "Portfolio website",
+      "summary": "A 3D portfolio inside a Bombay Art Deco building.",
+      "details": "Visitors scroll from the roof in the morning down to the street at night. Your story is in the studio, your jobs are on the office blackboard, your projects play on the cinema screen, and the postbox outside is the contact form.\n\nIt runs on your own computer first. When you like it, put it online with a free host.",
+      "includes": [
+        "All the files, yours to edit",
+        "A form for your own text, pictures and projects, so you don’t need to touch the code",
+        "A step-by-step guide, from the first start to putting it online"
+      ],
+      "price": 299,
+      "pictures": [
+        {
+          "src": "/media/kit-deco-house.webp",
+          "alt": "The Deco House portfolio: a pastel Art Deco building in 3D",
+          "ratio": 1.602
+        }
+      ],
+      "demo": "",
+      "elsewhere": "",
+      "state": "soon"
+    },
+    {
+      "id": "robot-dock",
+      "title": "Robot Dock",
+      "kind": "Portfolio website",
+      "summary": "A 3D harbour that visitors explore as a robot.",
+      "details": "Each project is a shipping container that opens when the robot walks up. A plain page with the same content is one click away for anyone in a hurry.",
+      "includes": [
+        "All the files, yours to edit",
+        "A form for your own text, pictures and projects, so you don’t need to touch the code",
+        "A step-by-step guide, from the first start to putting it online"
+      ],
+      "price": 299,
+      "pictures": [
+        {
+          "src": "/media/kit-robot-dock.webp",
+          "alt": "The Robot Dock portfolio: a robot in a 3D harbour",
+          "ratio": 1.602
+        }
+      ],
+      "demo": "",
+      "elsewhere": "",
+      "state": "soon"
+    },
+    {
+      "id": "carry-on",
+      "title": "Carry-On",
+      "kind": "Resume builder",
+      "summary": "Eight resume templates that hiring software can read.",
+      "details": "Fill in a form, pick a template, and download your resume as a PDF or Word file. A scanner then reads your PDF back and shows what a machine gets out of it.",
+      "includes": [
+        "Eight templates",
+        "PDF and Word files",
+        "A scanner that checks the finished PDF",
+        "A step-by-step guide"
+      ],
+      "price": 299,
+      "pictures": [
+        {
+          "src": "/media/kit-carry-on.webp",
+          "alt": "The Carry-On resume builder: an airport security belt",
+          "ratio": 1.602
+        }
+      ],
+      "demo": "",
+      "elsewhere": "",
+      "state": "soon"
+    }
+  ],
+  "policies": {
+    "privacy": "This page says what this website knows about you.\n\n## When you look around\nThere are no ads and no trackers. The covers of the tutorials come from YouTube, so Google receives your IP address when you see them. When you play a video, it plays in YouTube’s player, and YouTube’s own privacy policy applies.\n\n## When you write a message\nYour name, email address and message are stored so Kajal can answer you. Nobody else gets them. Ask for them to be deleted whenever you like.\n\n## When you buy something\nYour name, email address and what you bought are stored, because the law asks sellers to keep records and because you need them to download your files again. A ZIP you download has a small text file in it with your name and order number. Razorpay handles the payment. Your card or UPI details go to Razorpay and never reach this website.\n\n## Emails\nYour download link, and the message you write to Kajal, go out through Resend, a company that sends emails. It receives the email address and the text of that email for this. You don’t get any advertising.\n\n## Questions\nUse the contact form on this website.",
+    "terms": "These are the terms for using this website and buying from it.\n\n## The work on this website\nThe designs, pictures, videos and texts belong to Kajal or to the clients they were made for. Please don’t copy them or present them as your own. Brand names and logos in the work belong to their owners.\n\n## Buying\nProducts are digital files. Nothing is sent by post. Prices are in Indian rupees. After you pay, a page opens where you download your files, and you get the link by email. The link works for 72 hours, and each file can be downloaded 5 times. After that you can get a new link with your email address and order number. If you have used up your downloads, write to Kajal.\n\n## If something doesn’t work\nWrite to Kajal through the contact form with your order number. You get a working file or your money back.\n\n## The law\nIndian law applies.",
+    "refunds": "The products are files you can keep, so they can’t be sent back. This is how refunds work.\n\n## You get your money back if\n- the file is broken or missing, and it isn’t fixed within 7 days\n- the product isn’t what its page said it was\n- you paid twice for the same thing\n\n## You don’t get your money back if\n- you changed your mind after you downloaded the files\n- your computer can’t run the software that the page says you need\n\n## How to ask\nUse the contact form within 7 days of buying and include your order number. Approved refunds go back to the card, bank or UPI account you paid with, usually within 5 to 7 working days.",
+    "licence": "What you may do with the files you buy or download here.\n\n## You may\n- use them for yourself and for one client or business per purchase\n- change them in any way\n- put the finished result online or in print\n\n## You may not\n- sell, share or give away the files themselves, changed or not\n- put them in a pack, a template shop or a course\n- say that you made the original\n\nFonts and other parts made by someone else keep their own licence. The guide in the files names them."
+  }
+}

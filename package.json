@@ -1,0 +1,22 @@
+{
+  "name": "kajal-designly",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "engines": { "node": ">=22.22.0" },
+  "workspaces": ["content", "web", "server"],
+  "scripts": {
+    "dev": "node tools/dev.mjs",
+    "build": "npm run build --workspace web",
+    "start": "npm start --workspace server",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "typecheck": "node tools/each-workspace.mjs typecheck",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "pull-content": "node tools/pull-content.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1", "@types/node": "^26.6.12", "eslint": "^10.17.0", "eslint-plugin-react-hooks": "^7.1.1",
+    "typescript": "^6.0.3", "typescript-eslint": "^8.79.0", "vitest": "^5.1.2"
+  }
+}

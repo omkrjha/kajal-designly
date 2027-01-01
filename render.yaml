@@ -1,0 +1,24 @@
+# Render reads this file under New, Blueprint. It asks for the values marked sync: false.
+services:
+  - type: web
+    name: kajal-designly
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - { key: NODE_VERSION, value: "24" }
+      - { key: NODE_ENV, value: production }
+      - { key: SITE_URL, value: "https://kajaldesignly.com" }
+      - { key: TRUST_PROXY, value: "2" }
+      - { key: MONGODB_NAME, value: kajal_designly }
+      - { key: MONGODB_URI, sync: false }
+      - { key: OWNER_EMAIL, sync: false }
+      - { key: OWNER_PASSWORD, sync: false }
+      - { key: MAIL_FROM, value: "Kajal Designly <hello@kajaldesignly.com>" }
+      - { key: RESEND_API_KEY, sync: false }
+      - { key: RAZORPAY_KEY_ID, sync: false }
+      - { key: RAZORPAY_KEY_SECRET, sync: false }
+      - { key: RAZORPAY_WEBHOOK_SECRET, sync: false }

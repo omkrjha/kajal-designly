@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* Every colour, font and size of the website. Change them here. */
+@theme {
+  --color-*: initial;
+  --color-blue: #383e9e;
+  --color-deep: #2b3080;
+  --color-haze: #c9cbee;
+  --color-sun: #f4c97a;
+  --color-ink: #1e1e1e;
+  --color-soft: #57575f;
+  --color-paper: #fdfcf8;
+  --color-mist: #ececf4;
+  --color-stop: #b4232f;
+  --color-white: #fff;
+  --color-transparent: transparent;
+  --font-sans: "Poppins", system-ui, sans-serif;
+  --text-huge: clamp(2.9rem, 6.3vw, 7.2rem);
+  --text-huge--line-height: 0.98;
+  --text-title: clamp(2.2rem, 4.6vw, 4.6rem);
+  --text-title--line-height: 1.02;
+  --text-big: clamp(1.35rem, 2vw, 1.9rem);
+  --text-big--line-height: 1.3;
+  /* The same soft corner as the logo */
+  --radius-k: 0.9rem;
+}
+
+@layer base {
+  html { @apply bg-paper text-ink; -webkit-text-size-adjust: 100%; }
+  body { @apply font-sans leading-relaxed; overflow-x: clip; }
+  h1, h2, h3 { @apply font-semibold text-balance; }
+  h1, h2 { letter-spacing: -0.035em; }
+  h3 { letter-spacing: -0.015em; }
+  p { @apply text-pretty; }
+  button, summary, select, input[type="radio"], input[type="checkbox"] { cursor: pointer; }
+  button:disabled { cursor: default; }
+  :focus-visible { outline: 3px solid var(--color-blue); outline-offset: 3px; border-radius: 4px; }
+  .on-dark :focus-visible { outline-color: var(--color-sun); }
+  ::selection { background: var(--color-sun); color: var(--color-ink); }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[96rem] px-5 sm:px-8 lg:px-14; }
+  .button { @apply inline-flex min-h-13 items-center justify-center gap-2 rounded-k bg-blue px-6 text-center text-lg leading-tight font-semibold text-paper transition-colors hover:bg-ink; }
+  .on-dark .button { @apply bg-sun text-ink hover:bg-paper; }
+  .button:active:not(:disabled) { transform: translateY(1px); }
+  .button:disabled { @apply bg-mist text-soft; }
+  .button-plain { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-k border-2 border-current px-4 leading-tight font-semibold transition-colors hover:bg-ink hover:text-paper; }
+  .on-dark .button-plain { @apply hover:bg-paper hover:text-blue; }
+  .button-plain:disabled { @apply border-soft/30 text-soft; background: none; }
+  .link { @apply font-semibold underline decoration-2 underline-offset-4 hover:decoration-4; }
+  .field { @apply mt-1 block min-h-12 w-full rounded-k border-2 border-soft bg-white px-4 py-2 text-ink hover:border-ink; }
+  textarea.field { field-sizing: content; min-height: 6rem; resize: vertical; }
+  select.field { appearance: none; padding-right: 2.75rem; background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e1e1e' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 8 8 8 8-8'/%3E%3C/svg%3E") no-repeat right 1rem center / 0.9rem; }
+
+  /* Sections fit into each other like the pieces of the logo: the lower one has a knob that goes up into the one above. */
+  .piece { position: relative; }
+  .piece::before { content: ""; position: absolute; z-index: 1; bottom: calc(100% - var(--knob) * 0.28); left: var(--at, 12%); width: var(--knob); height: var(--knob); border-radius: 50%; background: inherit; }
+  .piece { --knob: clamp(4.25rem, 8vw, 8rem); }
+
+  /* Pictures in rows of the same height, none of them cropped */
+  .rows { --height: clamp(13rem, 27vw, 25rem); display: flex; flex-wrap: wrap; gap: clamp(1.5rem, 2.4vw, 2.5rem) clamp(0.9rem, 1.4vw, 1.5rem); }
+  .rows > li { flex: var(--ratio) 1 calc(var(--ratio) * var(--height)); max-width: 100%; }
+  .rows::after { content: ""; flex: 1 1 0; }
+  @media (width < 40rem) { .rows > li { flex: 1 0 100%; } .rows::after { display: none; } }
+
+  .strip { position: relative; display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; }
+  .strip > * { flex: none; scroll-snap-align: start; }
+  .words > h2 { @apply mt-10 mb-3 text-2xl; }
+  .words > h3 { @apply mt-8 mb-2 text-xl; }
+  .words > p, .words > ul { @apply my-4; }
+  .words > ul { @apply list-disc space-y-1.5 pl-5; }
+  .words > :first-child { margin-top: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }

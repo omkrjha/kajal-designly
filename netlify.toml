@@ -1,0 +1,84 @@
+# Netlify builds the website and sends everything under /api to the server on Render.
+# That way visitors only ever see one address, and the sign-in cookie works.
+
+[build]
+  command = "npm run build"
+  publish = "web/dist"
+  environment = { NODE_VERSION = "24" }
+
+# If the server on Render has another address, change it here.
+[[redirects]]
+  from = "/api/*"
+  to = "https://kajal-designly.onrender.com/api/:splat"
+  status = 200
+  force = true
+
+# Addresses of the old website
+[[redirects]]
+  from = "/projects/*"
+  to = "/work"
+  status = 301
+[[redirects]]
+  from = "/article/*"
+  to = "/learn"
+  status = 301
+[[redirects]]
+  from = "/products/*"
+  to = "/shop"
+  status = 301
+[[redirects]]
+  from = "/refund"
+  to = "/refunds"
+  status = 301
+[[redirects]]
+  from = "/license"
+  to = "/licence"
+  status = 301
+[[redirects]]
+  from = "/login"
+  to = "/manage"
+  status = 301
+[[redirects]]
+  from = "/dashboard/*"
+  to = "/manage"
+  status = 301
+
+# Pages that were added in /manage after the last build, and pages that only the browser knows
+[[redirects]]
+  from = "/work/*"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/learn/*"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/shop/*"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/orders/*"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/manage"
+  to = "/index.html"
+  status = 200
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 404
+
+# The same rules as in server/src/app.ts
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; script-src 'self' https://checkout.razorpay.com; style-src 'self' 'unsafe-inline' https:; font-src 'self' data: https:; connect-src 'self' https://*.razorpay.com; frame-src https://www.youtube-nocookie.com https://*.razorpay.com; img-src 'self' data: blob: https:; media-src 'self' blob: https:"
+    Cross-Origin-Opener-Policy = "same-origin-allow-popups"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Strict-Transport-Security = "max-age=31536000"
+    X-Content-Type-Options = "nosniff"
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
